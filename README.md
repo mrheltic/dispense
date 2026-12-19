@@ -8,12 +8,12 @@ L'idea alla base del progetto è che le informazioni debbano essere libere a liv
 - 🔄 Condividere le modifiche alle stesse condizioni.
 - 🚫 Non utilizzare i materiali per scopi commerciali.
 
-Se desideri ottenere i file in altri formati o proporre modifiche, contattami all'indirizzo email vincenzopioflorio@gmail.com oppure apri un issue sul repository 🤝💻.
+Se desideri ottenere i file in altri formati o proporre modifiche, apri un issue sul repository 🤝💻.
 
 Ogni contributo è benvenuto per migliorare e ampliare il progetto 🚀.
 
 Se vuoi sostenere il progetto, puoi fare una donazione attraverso il seguente link: [PayPal](https://www.paypal.com/paypalme/ushbro) 💌.
 
-Il prossimo passo è quello di convertire tutte le dispense in markdown, se vuoi aiutare a velocizzare il processo puoi contattarmi privatamente all'indirizzo mail
+Il prossimo passo è quello di convertire tutte le dispense in markdown, se vuoi aiutare a velocizzare il processo puoi aprire un issue
 
 ---
